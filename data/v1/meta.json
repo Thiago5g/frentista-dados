@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "versao": 20261229,
+  "geradoEm": "2026-12-29T04:32:10.698Z",
+  "dadosAte": "2026-12-04",
+  "totalPostos": 1279,
+  "sha256": "66e08a0462ecae26aeb9a05b793f2cec9342cfaa8a52afe75a9b1a0db303a317",
+  "bytes": 1298020,
+  "postos": {
+    "total": 38086,
+    "sha256": "f7d6b048a4aa18290c2ec2dccc7714f86bd06ef59f382beb75541552c1e26bfe",
+    "bytes": 6155900
+  }
+}
